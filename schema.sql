@@ -1,0 +1,1 @@
+-- Supabase schema for AI Audience Miner
